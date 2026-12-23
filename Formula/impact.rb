@@ -10,20 +10,20 @@ class Impact < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/AncientiCe/impact-rs/releases/download/v0.13.0/impact-0.13.0-aarch64-apple-darwin.tar.gz"
-      sha256 "3e66164d7169d8c6319625696311213697d567fc947e057cf82bf00b09208b19"
+      url "https://github.com/AncientiCe/impact-rs/releases/download/v0.14.0/impact-0.14.0-aarch64-apple-darwin.tar.gz"
+      sha256 "979756e7cede2641b0fde0e66a6ae9354e65e35bc43bda584f08467d3b95534d"
     end
 
     on_intel do
-      url "https://github.com/AncientiCe/impact-rs/releases/download/v0.13.0/impact-0.13.0-x86_64-apple-darwin.tar.gz"
-      sha256 "ed84a8f35dcaea23d0b4164a96e12771615b2cc3fdf8c4a27d41eee60c764b6e"
+      url "https://github.com/AncientiCe/impact-rs/releases/download/v0.14.0/impact-0.14.0-x86_64-apple-darwin.tar.gz"
+      sha256 "b1daca0cace23467fbc277168cd7020f619a9e703f2731e6de52e7a95868e0f9"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/AncientiCe/impact-rs/releases/download/v0.13.0/impact-0.13.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8c7f614c795682f9db188e2c929f061e1a673faa1713112c83f888fc6eb1b742"
+      url "https://github.com/AncientiCe/impact-rs/releases/download/v0.14.0/impact-0.14.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f3f80afb5ab0c66af073b7ae5b87986ded5b1d7b1d9b0655b339123939ca00b5"
     end
   end
 
